@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be My Valentine 💘</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating hearts -->
+  <div class="hearts" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="badge">💌 For You</div>
+
+      <h1>Hey <span id="hisName">My Love</span> 💗</h1>
+      <p class="subtitle">
+        I have something important to ask you...
+      </p>
+
+      <div class="photo">
+        <div class="photo-inner">
+          <span>✨</span>
+          <p>Our moments are my favorite.</p>
+        </div>
+      </div>
+
+      <h2 class="question">Will you be my Valentine? 💘</h2>
+
+      <div class="btn-row">
+        <button id="yesBtn" class="btn yes">Yes 🥰</button>
+        <button id="noBtn" class="btn no">No 🙈</button>
+      </div>
+
+
+    </section>
+
+    <!-- Success modal -->
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="modal-card">
+        <div class="modal-top">
+          <h3>YAYYYYY 💖</h3>
+          <button id="closeModal" class="close" aria-label="Close">✕</button>
+        </div>
+
+        <p id="finalMessage">
+          You just made me the happiest person ever 😭💘
+        </p>
+
+        <div class="actions">
+          <button id="confettiBtn" class="btn yes">More Confetti 🎉</button>
+          <a id="whatsAppBtn" class="btn ghost" href="+9470224674" target="_blank" rel="noopener">
+            Send this to her 📩
+          </a>
+        </div>
+
+        <p class="small">Happy Valentine’s Day 🌹</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
